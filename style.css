@@ -1,0 +1,117 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+
+/* قسم الغلاف */
+.hero-section {
+    position: relative;
+    height: 300px;
+    background: url("images/غلاف.jpg") center/cover no-repeat; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* طبقة تعتيم ليظهر النص والشعار */
+}
+
+.header-content { position: relative; z-index: 1; }
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #ffcc00;
+    margin-bottom: 10px;
+    background: white;
+}
+
+/* القائمة */
+.menu-container { padding: 20px; max-width: 800px; margin: auto; }
+
+.category-tabs { display: flex; justify-content: center; gap: 10px; margin-bottom: 20px; }
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.tab-btn.active { background: #ffcc00; color: #000; }
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.item-card {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.price { color: #e44d26; font-weight: bold; }item-card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center; /* لمحاذاة الصورة مع النص */
+    gap: 15px; /* مسافة بين الصورة والنص */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    margin-bottom: 10px;
+}
+
+.item-img {
+    width: 130px;  /* حجم الصورة */
+    height: 130px;
+    border-radius: 10px; /* زوايا منحنية */
+    object-fit: cover; /* لضمان عدم تمدد الصورة بشكل سيء */
+}
+
+.item-info {
+    flex-grow: 1; /* لتأخذ المساحة المتبقية */
+}
+
+.item-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+
+/* تنسيق زر الواتساب */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.order-btn {
+    background-color: #25D366; /* لون الواتساب الأصلي */
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.order-btn:hover { background-color: #128C7E; }
+
+.desc {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 5px 0;
+}

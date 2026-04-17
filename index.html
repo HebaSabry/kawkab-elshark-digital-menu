@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو المطعم الرقمي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="overlay"></div>
+        <div class="header-content">
+            <img src="images/logo.png" alt="شعار المطعم" class="logo">
+            <h1>مطعم كوكب الشرق</h1>
+            <p>أشهى المأكولات الشرقية والغربية</p>
+        </div>
+    </header>
+    
+
+    <main class="menu-container">
+        <div class="category-tabs">
+            <button class="tab-btn active" onclick="filterMenu('all')">الكل</button>
+            <button class="tab-btn" onclick="filterMenu('main')">أطباق رئيسية</button>
+            <button class="tab-btn" onclick="filterMenu('drinks')">مشروبات</button>
+            <button class="tab-btn" onclick="filterMenu('desserts')">حلويات</button>
+        </div>
+
+        <section class="menu-items" id="menu-grid">
+            </section>
+            
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
